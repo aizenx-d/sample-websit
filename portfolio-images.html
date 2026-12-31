@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIZENX Web Studio | Affordable websites for local businesses</title>
+<meta name="claude:search" content="A freelance web developer's business website for local shops, restaurants and salons. Visitors preview sample sites, see services and packages, and send quote requests through WhatsApp. Dark navy and electric blue design.">
+<meta name="description" content="Affordable, mobile-friendly websites for shops, restaurants, salons, startups and service providers. Get a free quote on WhatsApp.">
+<meta property="og:title" content="AIZENX Web Studio">
+<meta property="og:description" content="I build websites that grow your business.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121315;--panel:#1c1e21;--line:#383b40;--text:#f1f2f3;--mute:#aaadb2;--blue:#c9ccd1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:14px}h3{font-size:1.25rem;margin-bottom:8px}
+a{color:inherit}p{color:var(--mute)}
+.wrap{width:min(1100px,100% - 40px);margin:auto}
+section{padding:72px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+nav{display:flex;gap:18px;align-items:center;min-height:68px}
+nav b{margin-right:auto;font:700 1.3rem "Bricolage Grotesque",sans-serif}
+nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--blue);color:#121315;border:1px solid var(--blue);border-radius:10px;padding:11px 20px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0008}
+.ghost{background:transparent;color:var(--text)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.hero p{max-width:52ch;margin-top:18px;font-size:1.15rem}
+.win{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px #0009}
+.tabs{display:flex;gap:6px;padding:10px}
+.tabs button{flex:1;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px;cursor:pointer;font:inherit}
+.tabs button[aria-pressed=true]{color:#121315;background:var(--blue);border-color:var(--blue)}
+.site{padding:26px;background:#f2f2f3;color:#1c1e21;min-height:290px}
+.site p{color:#4d5055}
+.site .pic{height:110px;border-radius:10px;margin:16px 0;background:linear-gradient(120deg,#1c1e21,#8b8f96)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:.85rem}
+.tiles span{background:#dcdde0;border-radius:8px;padding:10px 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card .btn{margin-top:18px}
+.thumb{height:130px;border-radius:10px;background:#f2f2f3;color:#1c1e21;display:grid;place-items:center;margin-bottom:16px;font:700 1.3rem "Bricolage Grotesque",sans-serif;text-align:center;border-bottom:14px solid var(--blue)}
+form{display:grid;gap:12px;margin-top:22px;align-content:start}
+label{display:grid;gap:5px;font-weight:600}
+input,select,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit}
+:focus-visible{outline:3px solid #ffffff;outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px}
+footer{border-top:1px solid var(--line);padding:36px 0 100px}
+.float{position:fixed;right:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0px);z-index:11;border-radius:40px}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;width:min(460px,92vw);padding:24px}
+dialog::backdrop{background:#000a}
+@media(max-width:780px){.hero,.two{grid-template-columns:1fr}section{padding:52px 0}#menu{display:block;background:none;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 12px;font:inherit}
+.links{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line)}.links.open{display:grid;gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* refinement layer */
+body{background:radial-gradient(900px 500px at 80% 0,#24262b,transparent) no-repeat,var(--bg)}
+header{background:#121315e6;backdrop-filter:blur(12px)}
+.links a{color:var(--mute);padding:4px 0;border-bottom:2px solid transparent;transition:color .2s}
+.links a:hover,.links a.on{color:var(--text);border-color:var(--blue)}
+.hero{min-height:calc(100vh - 70px)}
+h1{letter-spacing:-.025em;text-wrap:balance}h2{letter-spacing:-.015em}
+section+section{border-top:1px solid #26282c}
+#srv{display:block}
+#srv .card{display:grid;grid-template-columns:1fr 1.6fr;gap:20px;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:22px 8px;transition:background .2s}
+#srv .card:hover{background:var(--panel)}
+.card{transition:border-color .2s,transform .2s}
+#work .card:hover,#plans .card:hover{transform:translateY(-4px);border-color:#777b82}
+#plans .card{display:flex;flex-direction:column;align-items:flex-start;padding:30px}
+#plans .card p{flex:1}
+#plans .card:nth-child(2){border:2px solid var(--blue);background:#25272b}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin-top:30px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--line);padding-top:18px}
+.steps li::before{content:counter(s);display:block;font:700 2rem "Bricolage Grotesque",sans-serif;margin-bottom:10px}
+#contact form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;margin:0}
+input,select,textarea{transition:border-color .2s}input:hover,select:hover,textarea:hover{border-color:#777b82}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.float{box-shadow:0 8px 24px #000a}
+@media(max-width:780px){.hero{min-height:0}#srv .card{grid-template-columns:1fr;gap:4px}nav{gap:10px}nav b{font-size:1.05rem}}
+.thumb{position:relative;display:block;height:190px;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f2f2f3}
+.thumb .bar{height:24px;background:#d5d6d9;padding-left:10px;font:12px/22px monospace;letter-spacing:3px}
+.thumb .mock{height:166px;display:grid;place-content:center;gap:10px}
+.thumb .mock::after{content:"";width:150px;height:46px;margin:auto;border-radius:6px;background:linear-gradient(120deg,#1c1e21,#8b8f96)}
+.thumb img{position:absolute;left:0;top:24px;width:100%;height:166px;object-fit:cover;object-position:top}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<b>AIZENX Web Studio</b>
+<div class="links" id="links" style="gap:18px"><a href="#about">About</a> <a href="#services">Services</a> <a href="#portfolio">Portfolio</a> <a href="#pricing">Pricing</a> <a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Hire Me</a>
+<button id="menu" aria-expanded="false">Menu</button>
+</nav></header>
+<main>
+<section class="wrap hero">
+<div>
+<h1>I Build Websites That Grow Your Business.</h1>
+<p>Affordable, mobile-friendly websites for local shops, restaurants, salons, startups and service providers.</p>
+<div class="row"><a class="btn" href="#contact">Get a Free Quote</a><a class="btn ghost wa" href="#contact">Chat on WhatsApp</a></div>
+</div>
+<div class="win">
+<div class="tabs" role="group" aria-label="Preview a sample website"></div>
+<div class="site" aria-live="polite"><h3 id="pt"></h3><p id="pp"></p><div class="pic"></div><div class="tiles" id="ptiles"></div></div>
+</div>
+</section>
+
+<section id="about" class="wrap"><h2>About me</h2><p style="max-width:66ch">I’m a freelance web developer who helps local businesses get online. You talk to me directly, explain what your business needs in plain words, and I turn it into a website your customers can use on their phones.</p></section>
+
+<section id="services" class="wrap"><h2>Services</h2><div class="grid" id="srv"></div></section>
+
+<section id="portfolio" class="wrap"><h2>Portfolio</h2><p>These are sample projects that show what I can build. They are not real clients.</p><div class="grid" id="work"></div></section>
+
+<section class="wrap"><h2>How it works</h2><ol class="steps">
+<li><h3>Tell me your needs</h3><p>Share your business details, photos and what you want the site to do.</p></li>
+<li><h3>Get your quote</h3><p>You receive the price and timeline before any work starts.</p></li>
+<li><h3>Review the design</h3><p>Check it on your phone and ask for changes.</p></li>
+<li><h3>Go live</h3><p>The site is published on your own web address.</p></li>
+</ol></section>
+
+<section id="pricing" class="wrap"><h2>Pricing</h2><p>Every business is different, so you get a clear quote before any work starts.</p><div class="grid" id="plans"></div></section>
+
+<section class="wrap"><h2>Why choose me</h2><div class="grid">
+<div class="card"><h3>Affordable pricing</h3><p>Packages sized for small local budgets.</p></div>
+<div class="card"><h3>Mobile-friendly design</h3><p>Built for the phones your customers use.</p></div>
+<div class="card"><h3>Fast delivery</h3><p>A delivery date is agreed before we begin.</p></div>
+<div class="card"><h3>Personalized support</h3><p>Message me directly for changes and questions.</p></div>
+</div></section>
+
+<section class="wrap"><h2>Questions people ask</h2>
+<details><summary>How much does a website cost?</summary><p>It depends on the pages and features. Send your requirements and you’ll get a quote first.</p></details>
+<details><summary>How long does it take?</summary><p>A simple landing page is quicker than an online store. The timeline is confirmed with your quote.</p></details>
+<details><summary>Do I need a domain and hosting?</summary><p>Yes, to go live on your own address. I can guide you through choosing and setting them up.</p></details>
+<details><summary>Can you redesign my old website?</summary><p>Yes. Share the current link and tell me what isn’t working.</p></details>
+<details><summary>What should I send to get started?</summary><p>Your business name, services, photos, address and contact details.</p></details>
+</section>
+
+<section id="contact" class="wrap two">
+<div><h2>Tell me about your business</h2><p>Fill in the form, confirm your mobile number with the SMS code, and your enquiry reaches me directly.</p><div class="row"><a class="btn wa" href="#contact">Chat on WhatsApp</a></div></div>
+<form data-kind="Quote request"><label>Name<input name="Name" required></label>
+<label>Mobile number<input name="Phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 digit number" autocomplete="tel-national" required></label>
+<div class="otp" hidden><label>6 digit code from SMS<input class="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label></div>
+<p class="status" role="status"></p>
+<label>Business<input name="Business"></label>
+<label>I need<select name="Need" id="need"></select></label>
+<label>Message<textarea name="Message" rows="4" required></textarea></label>
+<button class="btn">Send OTP</button></form>
+</section>
+<div id="captcha"></div>
+</main>
+<footer><div class="wrap"><h3>AIZENX Web Studio</h3><p>Websites for local businesses.</p><p><a class="wa" href="#contact">Chat on WhatsApp</a></p><p>© <span id="yr"></span> AIZENX Web Studio</p></div></footer>
+<a class="btn float wa" href="#contact">WhatsApp</a>
+<dialog id="demo"><h3 id="dt"></h3><p id="dp"></p><div class="row"><a class="btn" id="dq" target="_blank" rel="noopener">Ask for a site like this</a><button class="btn ghost" id="dc">Close demo</button></div></dialog>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+// Change these two values to update every WhatsApp button and form
+const COUNTRY_CODE="91", PHONE="7028760904";
+const link=m=>"https://wa.me/"+COUNTRY_CODE+PHONE+"?text="+encodeURIComponent(m);
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+const hello="Hi, I’d like a free quote for a website.";
+all(".wa").forEach(a=>{a.href=link(hello);a.target="_blank";a.rel="noopener"});
+
+const previews=[["Shop","Your neighbourhood store","Show products, timings and directions.",["Products","Offers","Visit us"]],
+["Restaurant","A table is waiting","Put your menu and booking one tap away.",["Menu","Reserve","Location"]],
+["Salon","Look your best","List services and take appointment requests.",["Services","Gallery","Book"]]];
+const show=i=>{const p=previews[i];$("#pt").textContent=p[1];$("#pp").textContent=p[2];$("#ptiles").innerHTML=p[3].map(t=>"<span>"+t+"</span>").join("");all(".tabs button").forEach((b,j)=>b.setAttribute("aria-pressed",i===j))};
+previews.forEach((p,i)=>{const b=document.createElement("button");b.textContent=p[0];b.onclick=()=>show(i);$(".tabs").append(b)});show(0);
+
+const services=[["Business websites","Your services, photos, location and contact details in one place."],["Landing pages","One focused page for an offer, event or launch."],["Online stores","A product catalogue with ordering options."],["Website redesigns","A fresh, faster version of your existing site."],["Ongoing maintenance","Updates, fixes and content changes."]];
+$("#srv").innerHTML=services.map(s=>`<div class="card"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+services.forEach(s=>$("#need").add(new Option(s[0])));
+
+// name, description, reference image URL, live website link (leave "" until ready)
+const work=[["Spice Courtyard","Sample restaurant site with a menu and table requests.","https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85",""],["Glow Salon","Sample salon site with services and booking requests.","https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85",""],["Daily Basket","Sample grocery store with a product catalogue.","https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85",""]];
+$("#work").innerHTML=work.map((w,i)=>`<article class="card"><div class="thumb"><div class="bar">●●●</div><div class="mock">${w[0]}</div><img src="${w[2]}" alt="${w[0]} reference photo" loading="lazy" decoding="async" onerror="this.remove()"></div><h3>${w[0]} (sample)</h3><p>${w[1]}</p><button class="btn" data-demo="${i}">View demo</button></article>`).join("");
+all("[data-demo]").forEach(b=>b.onclick=()=>{const w=work[b.dataset.demo];if(w[3]){window.open(w[3],"_blank","noopener");return}$("#dt").textContent=w[0]+" (sample)";$("#dp").textContent=w[1]+" A full live demo can be linked here once it is built.";$("#dq").href=link("Hi, I’d like a website like the "+w[0]+" sample.");$("#demo").showModal()});
+$("#dc").onclick=()=>$("#demo").close();
+
+const plans=[["Starter","A one-page site with contact details, photos and a WhatsApp button."],["Business","A multi-page site with services, gallery and enquiry form."],["Store","An online catalogue with ordering, scoped to your products."]];
+$("#plans").innerHTML=plans.map(p=>`<div class="card"><h3>${p[0]}</h3><p>${p[1]}</p><a class="btn" target="_blank" rel="noopener" href="${link("Hi, I’d like a quote for the "+p[0]+" package.")}">Get a Quote</a></div>`).join("");
+
+// Paste your Firebase web app config here
+const firebaseConfig={apiKey:"PASTE_API_KEY",authDomain:"PASTE_PROJECT.firebaseapp.com",projectId:"PASTE_PROJECT_ID",appId:"PASTE_APP_ID"};
+let auth,db,verifier;
+if(window.firebase&&!firebaseConfig.apiKey.startsWith("PASTE")){firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore()}
+all("form").forEach(f=>{
+  const btn=f.querySelector("button"),box=f.querySelector(".otp"),code=f.querySelector(".code"),note=f.querySelector(".status");
+  let pending=null,sentTo="";
+  const reset=()=>{pending=null;box.hidden=true;code.value="";btn.textContent="Send OTP"};
+  f.elements.Phone.oninput=reset;
+  async function save(){
+    const d=Object.fromEntries(new FormData(f));delete d.Phone;
+    await db.collection("leads").add({...d,type:f.dataset.kind,phone:auth.currentUser.phoneNumber,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+    f.reset();reset();note.textContent="Sent. Thank you, I will contact you soon.";
+  }
+  f.onsubmit=async e=>{
+    e.preventDefault();
+    if(!db){note.textContent="This form is not connected yet. Please use the WhatsApp button.";return}
+    const number="+"+COUNTRY_CODE+f.elements.Phone.value;
+    btn.disabled=true;
+    try{
+      if(auth.currentUser&&auth.currentUser.phoneNumber===number)await save();
+      else if(pending&&sentTo===number){await pending.confirm(code.value.trim());await save()}
+      else{
+        verifier=verifier||new firebase.auth.RecaptchaVerifier("captcha",{size:"invisible"});
+        pending=await auth.signInWithPhoneNumber(number,verifier);sentTo=number;
+        box.hidden=false;code.focus();btn.textContent="Verify and send";note.textContent="Code sent to "+number;
+      }
+    }catch(err){
+      note.textContent=err.code==="auth/invalid-verification-code"?"That code is wrong. Check the SMS and try again.":"Could not complete this ("+(err.code||"error")+"). Try again.";
+      if(verifier&&!pending){verifier.clear();verifier=null}
+    }
+    btn.disabled=false;
+  };
+});
+
+const menu=$("#menu"),links=$("#links");
+menu.onclick=()=>menu.setAttribute("aria-expanded",links.classList.toggle("open"));
+links.onclick=()=>{links.classList.remove("open");menu.setAttribute("aria-expanded",false)};
+
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)all("#links a").forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+all("section[id]").forEach(x=>spy.observe(x));
+let turn=0;
+const auto=matchMedia("(prefers-reduced-motion: reduce)").matches?0:setInterval(()=>show(++turn%previews.length),4000);
+$(".win").addEventListener("pointerdown",()=>clearInterval(auto));
+$(".win").addEventListener("focusin",()=>clearInterval(auto));
+$("#yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
+
